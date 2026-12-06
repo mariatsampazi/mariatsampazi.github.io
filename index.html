@@ -172,24 +172,6 @@
         /* Location-colored timeline dots */
         .experience-item.loc-us::before { background: #B22234; }  /* US: flag red */
         .experience-item.loc-gr::before { background: #0D5EAF; }  /* Greece: flag blue */
-        .timeline-legend {
-            display: flex;
-            gap: 16px;
-            margin: -6px 0 14px 120px;
-            font-size: 0.8em;
-            color: #888;
-        }
-        .timeline-legend span::before {
-            content: '';
-            display: inline-block;
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            margin-right: 6px;
-            vertical-align: middle;
-        }
-        .timeline-legend .loc-us::before { background: #B22234; }
-        .timeline-legend .loc-gr::before { background: #0D5EAF; }
 
         /* Responsive Design */
         @media (max-width: 600px) {
@@ -223,9 +205,6 @@
         }
         .experience-item::before {
             left: -28px;
-        }
-        .timeline-legend {
-            margin-left: 15px;
         }
         }
            /* About Section Styles */
@@ -305,11 +284,6 @@
 
         <section id="experience">
             <h2>Experience</h2>
-
-            <div class="timeline-legend">
-                <span class="loc-us">United States</span>
-                <span class="loc-gr">Greece</span>
-            </div>
 
             <div class="experience-timeline">
                 <div class="experience-item loc-gr">
