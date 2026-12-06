@@ -169,6 +169,27 @@
         .experience-item p strong {
             color: #333;
         }
+        /* Location-colored timeline dots */
+        .experience-item.loc-us::before { background: #B22234; }  /* US: flag red */
+        .experience-item.loc-gr::before { background: #0D5EAF; }  /* Greece: flag blue */
+        .timeline-legend {
+            display: flex;
+            gap: 16px;
+            margin: -6px 0 14px 120px;
+            font-size: 0.8em;
+            color: #888;
+        }
+        .timeline-legend span::before {
+            content: '';
+            display: inline-block;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+        .timeline-legend .loc-us::before { background: #B22234; }
+        .timeline-legend .loc-gr::before { background: #0D5EAF; }
 
         /* Responsive Design */
         @media (max-width: 600px) {
@@ -202,6 +223,9 @@
         }
         .experience-item::before {
             left: -28px;
+        }
+        .timeline-legend {
+            margin-left: 15px;
         }
         }
            /* About Section Styles */
@@ -282,29 +306,34 @@
         <section id="experience">
             <h2>Experience</h2>
 
+            <div class="timeline-legend">
+                <span class="loc-us">United States</span>
+                <span class="loc-gr">Greece</span>
+            </div>
+
             <div class="experience-timeline">
-                <div class="experience-item">
+                <div class="experience-item loc-gr">
                     <span class="timeline-date">Jul 2026 –<br>Present</span>
                     <h3>Postdoctoral Researcher</h3>
                     <p><strong>I-SENSE Group, Institute of Communication and Computer Systems (ICCS)<br>National Technical University of Athens</strong></p>
                     <p>Athens, Greece</p>
                 </div>
 
-                <div class="experience-item">
+                <div class="experience-item loc-us">
                     <span class="timeline-date">Sep 2021 –<br>Jun 2026</span>
                     <h3>PhD Candidate & Research Assistant</h3>
                     <p><strong>Institute for Intelligent Networked Systems (INSI)<br>Northeastern University</strong></p>
                     <p>Boston, Massachusetts, United States</p>
                 </div>
 
-                <div class="experience-item">
+                <div class="experience-item loc-us">
                     <span class="timeline-date">Jun 2025 –<br>Aug 2025</span>
                     <h3>Nokia Research and Technology</h3>
                     <p><strong>Nokia</strong></p>
                     <p>Greater Chicago Area, United States</p>
                 </div>
 
-                <div class="experience-item">
+                <div class="experience-item loc-gr">
                     <span class="timeline-date">Nov 2020 –<br>May 2021</span>
                     <h3>Undergraduate Research Assistant</h3>
                     <p><strong>National Technical University of Athens</strong></p>
